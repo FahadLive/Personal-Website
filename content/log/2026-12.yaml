@@ -1,0 +1,8 @@
+- date: 2026-12-17
+  project: "Summit"
+  summary: |
+    Made an app to track attendance specifically for my classes (planning to extend it)
+  mood: 🏂
+  images:
+    - /content/log-assets/2026-12-17-ya7l-1.webp
+  til: ["flutter"]
